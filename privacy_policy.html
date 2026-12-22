@@ -46,7 +46,8 @@
       <p>Grup oluştururken adını, ilini ve ilçesini seçersin. Üyeliğin, davetler ve yönetim rolleri hangi gruplara erişebildiğini belirler. Geçerli grup kodunu alan kişi gruba katılabilir. Kodu iptal etmek daha önce katılan üyeleri gruptan çıkarmaz.</p>
       <p>Üyeler maçın yerini ve saatini, katılım yanıtlarını, kadro değişikliklerini, yedekleri, tabelacıyı, canlı ve kesin skorları, golleri, asistleri ve istatistikleri görebilir.</p>
       <p>Maçın yıldızı oyları anonim değildir. Oyunu güncelleyebilmen için senin ve seçtiğin oyuncunun hesap kimlikleri birlikte tutulur. Profilini gören grup üyeleri, tüm gruplarında kaç kez maçın yıldızı seçildiğini görebilir. Bu sayı diğer gruplarının adlarını, maçlarını veya oylarını göstermez.</p>
-      <p>Sohbette mesaj, gönderenin adı ve kimliği, gönderim zamanı ve alıcılar kaydedilir. Mesajı gönderildiği anda erişim verilen üyeler görebilir. Uygulama içi bildirimlerde alıcılar ve okundu bilgisi tutulur.</p>
+      <p>Sohbette mesaj, gönderenin adı ve kimliği, gönderim zamanı ve alıcılar kaydedilir. Mesajını, gönderdiğin sırada erişimi olan üyeler görebilir. Grup açık kaldığı sürece mesajların korunur. Hesabını sildiğinde yazdığın mesajlar da silinir.</p>
+      <p>Uygulama içi bildirimlerde alıcılar ve okundu bilgisi tutulur.</p>
     </section>
 
     <section class="card">
@@ -64,16 +65,16 @@
       <h2><span class="badge" aria-hidden="true">4</span>Kurulum ölçümü</h2>
       <p>Her gün uygulamayı açan farklı kurulumları saymak için Firebase Installations’ın verdiği kurulum kimliğinden cihazında tek yönlü bir özet üretilir. Uygulama doğrulanabiliyorsa giriş yapmadan, aksi hâlde giriş yaptıktan sonra bu özet sunucuya gönderilir. Bu ölçüm için bildirim izni gerekmez.</p>
       <p>Ölçümde özetle birlikte Android veya iOS bilgisi, uygulama sürümü, sunucudaki ilk ve son ölçüm zamanı ve App Check doğrulama durumu tutulur. Kayıt, cihazındaki kurulumla ilişkilendirilebilir. Hesap kimliğin, mesajların, bildirim anahtarın ve donanım kimliğin bu kayda eklenmez.</p>
-      <p>Uygulamayı yeniden yüklemek veya verilerini sıfırlamak yeni kurulum sayılabilir. Bu ölçüm uygulamayı ne zaman kaldırdığını göstermez.</p>
+      <p>Uygulamayı yeniden yüklemek veya verilerini sıfırlamak yeni kurulum sayılabilir. Bu ölçüm uygulamayı ne zaman kaldırdığını göstermez. Mağazanın bildirdiği, uygulamanın yüklü olduğu etkin cihaz sayısı ile uygulamayı açan kurulumların sayısı ayrı izlenir. Bu toplamlar hesabınla eşleştirilmez.</p>
     </section>
 
     <section class="card">
       <h2><span class="badge" aria-hidden="true">5</span>Bildirimler ve güvenlik</h2>
-      <p>Cihaz bildirimlerine izin verip bildirimleri açtığında bildirim sağlayıcısının kayıt anahtarı hesabınla eşleşir. Bu cihazdaki tercihini hatırlamak için hesabın ve kurulum bilginden ayrı bir özet üretilir. Bu özet kurulum ölçümünde kullanılmaz.</p>
+      <p>Telefonuna bildirim göndermek için iznini isteriz. İzin vermezsen cihaz bildirimleri kapalı kalır. İzin verdiğinde ve bildirimler açıkken bildirim sağlayıcısının kayıt anahtarı hesabınla eşleşir. Tercihini Ayarlar’dan değiştirebilirsin. Bu cihazdaki tercihini hatırlamak için hesabın ve kurulum bilginden ayrı bir özet üretilir. Bu özet kurulum ölçümünde kullanılmaz.</p>
       <p>Çıkış yaptığında cihazın gönderim anahtarı kaldırılır. Bildirimleri tüm cihazlarda kapattığında onay kayıtları da kaldırılır. Uygulama içindeki bildirimler ayrı çalışır.</p>
       <p>Telefon bildirimleri Firebase Cloud Messaging ve iPhone’da Apple’ın bildirim hizmeti üzerinden iletilir. Kilit ekranında genel bir uyarı görünür.</p>
       <p>Bir hesabı engellediğinde yeni sohbet mesajlarınız ve profil fotoğraflarınız karşılıklı gizlenir. Önceki mesajlar ve ortak maç kayıtları silinmez.</p>
-      <p>Şikâyet ettiğinde iki hesabın kimlikleri, açıklaman ve inceleme durumu kaydedilir. Yetkili yönetici başvuruları değerlendirmek ve hesap güvenliğini sağlamak için ilgili kayıtları inceleyebilir.</p>
+      <p>Şikâyetin açıkken açıklaman, senin ve şikâyet ettiğin kişinin hesap kimlikleri ile inceleme durumu tutulur. Yetkili yönetici başvuruyu değerlendirmek ve hesap güvenliğini sağlamak için bu kaydı inceleyebilir. Şikâyet kapatıldığında açıklama ve iki tarafın bilgileriyle birlikte kayıt silinir. Yalnızca kapatılan şikâyetlerin toplam sayısı tutulur.</p>
     </section>
 
     <section class="card">
@@ -86,13 +87,13 @@
     <section class="card">
       <h2><span class="badge" aria-hidden="true">7</span>Hizmet sağlayıcıları ve yurt dışına aktarım</h2>
       <p>Hesap işlemleri, veri saklama, sunucu işlevleri ve bildirimler için Google Firebase kullanılır. 3412’nin Firestore veritabanı, profil fotoğrafı depolama alanı ve sunucu işlevleri Frankfurt’tadır. <a href="https://firebase.google.com/support/privacy">Google’ın açıklamasına göre</a> Firebase Authentication verileri ABD’de işler. Giriş ve bildirim hizmetleri de yurt dışında veri işleyebilir.</p>
-      <p>E-postayla iletişime geçtiğinde gönderen adresin, mesajın ve paylaştığın hesap bilgileri talebini inceleyip yanıtlamak için Microsoft Outlook üzerinden işlenir.</p>
+      <p>E-postayla iletişime geçtiğinde gönderen adresin, mesajın ve paylaştığın hesap bilgileri talebini inceleyip yanıtlamak için Microsoft Outlook üzerinden işlenir. Destek talebin sonuçlanınca Hüseyin Yılmaz ilgili destek yazışmalarını Outlook’tan kendisi siler.</p>
       <p><strong>Taslak.</strong> Yurt dışı aktarımlarında her hizmet için geçerli hukuki mekanizma ve alıcıların ayrıntıları henüz doğrulanmadı.</p>
     </section>
 
     <section class="card" id="hesap-silme">
       <h2><span class="badge" aria-hidden="true">8</span>Hesap silme</h2>
-      <p>3412’yi cihazından kaldırmak, çıkış yapmak veya gruptan ayrılmak hesabını silmez. <strong>Hesap silme işlemi geri alınamaz.</strong></p>
+      <p>Uzun süre giriş yapmasan da hesabın bu nedenle silinmez. 3412’yi cihazından kaldırmak, çıkış yapmak veya gruptan ayrılmak hesabını silmez. <strong>Hesap silme işlemi geri alınamaz.</strong></p>
       <h3>Uygulama içinden</h3>
       <ol>
         <li>Sahibi olduğun grupta başka üyeler varsa önce Üyeler bölümünden bir üyeyi seçip <strong>Grubu devret</strong> işlemini tamamla.</li>
@@ -105,20 +106,30 @@
       <p>Şifreni, doğrulama kodunu veya davet kodunu gönderme.</p>
       <h3>Hangi kayıtlar silinir?</h3>
       <p>Giriş hesabın silindiğinde arka planda temizlik başlar. Onay kaydın, profilin, kullanıcı adın, fotoğrafın, üyeliklerin, oluşturduğun davetler ve yazdığın grup sohbeti mesajları silme kapsamındadır.</p>
-      <p>Cihaz bildirim kayıtların ve izinlerin, engelleme ilişkilerin, yaptığın veya sana yöneltilen şikâyetler, maç başvuruların ve saha taleplerin de temizlenir. Silinmesini onayladığın tek kişilik gruplar içerikleriyle kaldırılır.</p>
+      <p>Cihaz bildirim kayıtların ve bildirim onayların, engelleme ilişkilerin, yaptığın veya sana yöneltilen açık şikâyetler, maç başvuruların ve saha taleplerin de temizlenir. Yalnızca tek üyesi ve sahibi olduğun, silinmesini onayladığın gruplar içerikleriyle birlikte kaldırılır.</p>
     </section>
 
     <section class="card">
       <h2><span class="badge" aria-hidden="true">9</span>Kalabilecek kayıtlar ve saklama süreleri</h2>
-      <p>Diğer grupların maç geçmişi, skorları ve diğer oyuncuların gol ve asist kayıtları korunur. Temizlik tamamlandığında hesabınla bağlantısı bulunabilen gruplardaki maç oluşturma, katılım, kadro, tabelacı, gol, asist ve misafir kayıtlarından hesap kimliğin çıkarılır. Verdiğin ve aldığın yıldız oyları kaldırılır. Kimliğin sohbet ve bildirim alıcılarından ve okundu kayıtlarından çıkarılır.</p>
+      <h3>Diğer gruplardaki maç geçmişi</h3>
+      <p>Diğer grupların kesinleşmiş maç sonuçları ve oyuncuların istatistikleri korunur. Temizlik tamamlandığında oynadığın takım, o maçtaki sayısal verilerin, gollerin, asistlerin ve verdiğin veya aldığın yıldız oyları eski hesabınla bağlantısı kesilerek saklanır. Adın yerine <strong>Silinen Hesap</strong> görünür. Her maçta farklı ve rastgele bir kimlik kullanılır.</p>
+      <p>Hesabınla bağlantısı bulunabilen gruplarda maç oluşturma, katılım, kadro, tabelacı ve misafir kayıtlarından eski hesap kimliğin çıkarılır. Sohbet ve bildirim alıcı listeleri ile okundu kayıtlarından da kimliğin kaldırılır.</p>
+      <h3>Diğer kayıt ve kopyalar</h3>
       <ul>
         <li>Hesap kimliğinle eşleştirilmeyen kurulum ölçümleri ve toplamlar korunur.</li>
         <li>Geçmiş üyelikler kaydedilmeye başlamadan önce ayrıldığın ve hesabınla bağlantısı bulunamayan eski gruplarda bazı kimlik kayıtların kalabilir. Temizlik daha önce silinmiş hesaplar için kendiliğinden tekrarlanmaz.</li>
         <li>Başkalarının yazdığı mesajlarda ve elle eklenen oyuncu ya da turnuva kayıtlarında adın kalabilir. Onaylanmış saha adı ve yeri ortak katalogda kalır.</li>
         <li>Başkalarının aldığı ekran görüntüleri ve uygulama dışındaki kopyalar bu işlemle silinemez.</li>
       </ul>
+      <h3>Teknik hizmetlerin saklama süreleri</h3>
+      <p>Bu süreler 3412’nin kullandığı hizmetlerin kendi kayıt ve kurtarma ayarlarıdır. Tüm kişisel veriler için ortak bir yasal saklama süresi belirlemez.</p>
+      <ul>
+        <li>Frankfurt’taki profil fotoğrafı depolama alanında silinen dosya, <a href="https://docs.cloud.google.com/storage/docs/soft-delete">7 gün boyunca kurtarılabilir</a>.</li>
+        <li>Firestore’da kayıtların <a href="https://firebase.google.com/docs/firestore/pitr">önceki sürümlerine 1 saat boyunca</a> erişilebilir. Zamanlanmış Firestore yedeği veya belirli bir süre dolunca kayıtları otomatik silen bir TTL kuralı yoktur.</li>
+        <li><a href="https://docs.cloud.google.com/logging/docs/store-log-entries">Cloud Logging</a> hizmetinin küresel günlük alanlarında olağan kayıtlar (<code>_Default</code>) 30 gün, zorunlu denetim kayıtları (<code>_Required</code>) 400 gün tutulur.</li>
+      </ul>
       <p><a href="https://firebase.google.com/support/privacy">Google, Firebase Authentication için</a> kaydettiği IP adreslerini birkaç hafta tuttuğunu, diğer kimlik doğrulama bilgilerini hesap silme başlatıldıktan sonra en geç 180 gün içinde aktif sistemlerinden ve yedeklerinden kaldırdığını belirtir. Bu süre yalnızca Google’ın açıkladığı kimlik doğrulama verileri içindir.</p>
-      <p><strong>Taslak.</strong> Kalan kayıtların saklama süreleri ve hukuki dayanakları ile uygulama günlükleri ve yedeklerinin silinme takvimi henüz kesinleşmedi.</p>
+      <p><strong>Taslak.</strong> Yukarıda açıklananların dışında kalan saklama süreleri ve kayıtların hukuki dayanakları henüz kesinleşmedi.</p>
     </section>
 
     <section class="card" id="haklar">
